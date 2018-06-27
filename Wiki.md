@@ -30,3 +30,5 @@ Uma vez com NodeJS e o NPM instalados, é necessário instalar 2 módulos globai
 
 
 ![Popularidade](https://uploaddeimagens.com.br/images/001/483/856/original/pop.png?1530077435)
+
+![2017](https://uploaddeimagens.com.br/images/001/483/860/original/pop2.png?1530077858)
