@@ -1,1 +1,1 @@
-Welcome to the Projeto-com-Ionic-Cordova wiki!
+Ola, aqui encontra-se a Wiki do projeto, boa leitura!
