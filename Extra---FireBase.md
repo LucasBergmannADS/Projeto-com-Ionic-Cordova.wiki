@@ -15,5 +15,5 @@ Exemplo da key:
 - authDomain: "teste-teste.firebaseapp.com",
 - databaseURL: "https://teste-teste.firebaseio.com",
 - projectId: "teste-teste",
-- storageBucket: "teste-5551.appspot.com",
+- storageBucket: "teste-teste.appspot.com",
 - messagingSenderId: "10101010101010"
