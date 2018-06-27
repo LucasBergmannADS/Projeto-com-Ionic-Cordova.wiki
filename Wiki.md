@@ -28,7 +28,15 @@ Uma vez com NodeJS e o NPM instalados, é necessário instalar 2 módulos globai
 
 ## Mercado
 
-
+- Abaixo Informações de 2016
+---------------------------
 ![Popularidade](https://uploaddeimagens.com.br/images/001/483/856/original/pop.png?1530077435)
 
+- Abaixo Informações de 2017
+-----------------------------
 ![2017](https://uploaddeimagens.com.br/images/001/483/860/original/pop2.png?1530077858)
+- Abaixo Apps realizados por Ionic
+------------------------------------------
+![apps](https://uploaddeimagens.com.br/images/001/483/867/original/pop3.png?1530078127)
+-----------------------------
+# [Clique aqui para a Consulta de Apps realizados](https://showcase.ionicframework.com/apps/archive)
