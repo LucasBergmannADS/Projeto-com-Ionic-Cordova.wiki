@@ -13,7 +13,10 @@ Após criar sua conta
 Exemplo da key:
 - apiKey: "aiknmiuhn-RBB6noikj_oDIpBgjknmj8-i-Z8A",
 - authDomain: "teste-teste.firebaseapp.com",
-- databaseURL: "https://teste-teste.firebaseio.com",
+- databaseURL: "https://teste-teste1010.firebaseio.com",
 - projectId: "teste-teste",
 - storageBucket: "teste-teste.appspot.com",
 - messagingSenderId: "10101010101010"
+-----------
+
+## Logo apos adicione a key a seu projeto, va até a aba que diz database e crie o BD, após isso o back-end do seu projeto se encarregara de armazena as tabelas
