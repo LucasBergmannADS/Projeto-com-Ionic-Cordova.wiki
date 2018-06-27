@@ -40,3 +40,25 @@ Uma vez com NodeJS e o NPM instalados, é necessário instalar 2 módulos globai
 ![apps](https://uploaddeimagens.com.br/images/001/483/867/original/pop3.png?1530078127)
 -----------------------------
 # [Clique aqui para a Consulta de Apps realizados](https://showcase.ionicframework.com/apps/archive)
+
+-----------------------------------------------
+
+## Vantagens
+A grande vantagem do Ionic é que seu desenvolvimento foi pensado em utilizar os recursos mais novos do CSS, HTML e JavaScript com o objetivo de prover para o desenvolvedor uma gama de componentes pré-prontos de alta qualidade e desempenho;
+
+A equipe por trás da ferramenta está trabalhando a todo vapor lançando correções e melhorias continuamente e ouvindo bastante os desenvolvedor que a estão utilizando;
+
+É também um ótimo projeto para contribuir pois o desenvolvimento é bastante simples e a comunidade é bastante receptiva.
+
+-----------------------
+## Desvantagens
+Pode haver problemas de desempenho se você precisar usar muitos retornos de chamada para o código nativo;
+
+Se seus usuários preferirem a aparência da interface do usuário nativa, a mesma aparência da interface do usuário em todos os dispositivos pode desativá-los;
+
+O desenvolvimento de gráficos avançados ou transições interativas será difícil.
+
+-----------------------
+
+## Objetivo do projeto
+Trazer um pouco deste Framework que pode ser utilizado em muitas aplicações, o CRUD que foi realizado é uma agenda que armazena nome e numero do contato, alem de excluir e alterar, uma pequena demonstração do que se pode realizar com o Framework.
