@@ -27,5 +27,6 @@ Uma vez com NodeJS e o NPM instalados, é necessário instalar 2 módulos globai
 -------------------------------
 
 ## Mercado
-![](https://uploaddeimagens.com.br/imagens/pop-png-483ce6f7-adfe-41f1-b0d6-4ea19176c74b)
 
+
+![Popularidade](https://uploaddeimagens.com.br/images/001/483/856/original/pop.png?1530077435)
